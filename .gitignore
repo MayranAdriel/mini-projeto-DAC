@@ -1,0 +1,15 @@
+target/
+*.war
+*.jar
+*.class
+*.log
+*.pdf
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
+.env
