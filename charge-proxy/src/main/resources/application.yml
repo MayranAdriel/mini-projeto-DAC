@@ -1,0 +1,21 @@
+server:
+  port: ${SERVER_PORT:8081}
+
+spring:
+  application:
+    name: charge-proxy
+
+cxf:
+  path: /ws
+
+asaas:
+  api:
+    base-url: ${ASAAS_BASE_URL:https://api-sandbox.asaas.com/v3}
+    key: ${ASAAS_API_KEY:}
+
+webhook:
+  security:
+    auth-token: ${WEBHOOK_AUTH_TOKEN:dac-pix-webhook-token}
+
+observer:
+  default-manager-soap-url: ${MANAGER_OBSERVER_SOAP_URL:http://charge-manager:8080/ws/observer}
